@@ -16,13 +16,11 @@ days = st.number_input("Enter Days to Search (1-30):", min_value=1, max_value=30
 
 # List of broader keywords
 keywords = [
- "Affair Relationship Stories", "Reddit Update", "Reddit Relationship Advice", "Reddit Relationship", 
-"Reddit Cheating", "AITA Update", "Open Marriage", "Open Relationship", "X BF Caught", 
-"Stories Cheat", "X GF Reddit", "AskReddit Surviving Infidelity", "GurlCan Reddit", 
-"Cheating Story Actually Happened", "Cheating Story Real", "True Cheating Story", 
-"Reddit Cheating Story", "R/Surviving Infidelity", "Surviving Infidelity", 
-"Reddit Marriage", "Wife Cheated I Can't Forgive", "Reddit AP", "Exposed Wife", 
-"Cheat Exposed"
+    "Friendship Stories","School Update","Friendship Advice","Best Friends","Exam Cheating Caught","Lesson Learned Update",      
+    "Open Friendship","Sharing Toys","Best Friend Caught Lying","Stories of Honesty","Old Friend Story","AskKids Surviving Mistakes",  
+    "GirlCan Shine","Honest Story Actually Happened","Honest Story Real","True Friendship Story","Kids Honest Story",       
+    "R/Surviving Mistakes","Surviving Mistakes","Friendship in School","Friend Lied I Forgave","Reddit Playtime","Exposed Mistake",            
+    "Cheating in Game Exposed"     
 ]
 
 # Fetch Data Button
