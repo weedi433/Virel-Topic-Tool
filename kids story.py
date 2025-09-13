@@ -16,7 +16,8 @@ days = st.number_input("Enter Days to Search (1-30):", min_value=1, max_value=30
 
 # List of broader keywords
 keywords = [
-   "Crazy Playground Pranks", "Epic School Fails", "Silly Classroom Moments", "Funny Snack Time", "Hilarious Playground Games", "Kids Joke Battle", "Laugh Out Loud School", "Funny Homework Fails", "Prank Wars at School", "Comedic Recess Moments", "Giggle Time Adventures", "Funny Sports Day", "Silly Teacher Moments", "Epic Lunchroom Fails", "Kids Funny Talent Show", "Hilarious Group Projects", "Classroom Comedy Chaos", "Playground Giggles", "Funny Birthday Pranks", "Crazy Science Experiments", "Kids Dance Fails", "Funny Art Class Moments", "Epic Field Trip Fails", "Hilarious Hide and Seek", "Silly Game Challenges"
+   "Taylor Swift", "Cristiano Ronaldo", "Lionel Messi", "Beyoncé", "Kylie Jenner", "Kim Kardashian", "Dwayne Johnson", "Shah Rukh Khan", "Priyanka Chopra", "Virat Kohli", "Billie Eilish", "Ariana Grande", "Brad Pitt", "Angelina Jolie", "Robert Downey Jr.", "Tom Cruise", "Leonardo DiCaprio", "Jennifer Lopez", "Rihanna", "Elon Musk", "Oprah Winfrey", "Ellen DeGeneres", "Drake", "Kendall Jenner", "Harry Styles", "Selena Gomez", "Chris Hemsworth", "Scarlett Johansson", "Michael Jordan", "LeBron James", "David Beckham", "Emma Watson", "Will Smith", "Miley Cyrus", "Shakira", "Cardi B", "Justin Bieber", "Gal Gadot", "Keanu Reeves", "Zendaya", "Margot Robbie", "Tom Holland", "Bill Gates", "Mark Zuckerberg", "Adele", "Lady Gaga", "Morgan Freeman", "Chris Evans", "Demi Lovato", "Post Malone"
+
 ]
 
 # Fetch Data Button
