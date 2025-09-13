@@ -16,11 +16,7 @@ days = st.number_input("Enter Days to Search (1-30):", min_value=1, max_value=30
 
 # List of broader keywords
 keywords = [
-    "Friendship Stories","School Update","Friendship Advice","Best Friends","Exam Cheating Caught","Lesson Learned Update",      
-    "Open Friendship","Sharing Toys","Best Friend Caught Lying","Stories of Honesty","Old Friend Story","AskKids Surviving Mistakes",  
-    "GirlCan Shine","Honest Story Actually Happened","Honest Story Real","True Friendship Story","Kids Honest Story",       
-    "R/Surviving Mistakes","Surviving Mistakes","Friendship in School","Friend Lied I Forgave","Reddit Playtime","Exposed Mistake",            
-    "Cheating in Game Exposed"     
+   "Funny Friendship Stories", "Daily Playground Update", "Kid Advice on Friendship", "School Friends", "Classroom Mischief Caught", "Oops! Update", "Open Playdate", "Sharing Snacks", "Best Friend Caught Cheating", "Funny Classroom Stories", "Prank Gone Wrong", "Surviving Playground Trouble", "GirlCan Win Game", "Real Funny Story Happened", "True Comedy Story", "Kids Laugh Story", "Classroom Funny Incident", "R/Playground Adventures", "Surviving Funny Fails", "School Fun and Pranks", "Friend Played Trick I Forgave", "Reddit Playtime", "Exposed Prank", "Cheat in Game Exposed"
 ]
 
 # Fetch Data Button
